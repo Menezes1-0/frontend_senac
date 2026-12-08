@@ -1,3 +1,45 @@
 header {
+    margin-left: 20px;
+    color: #005bc5;
+    margin-top: 50px;
+    text-align: left;
+}
+
+body {
+    background-color: whitesmoke;
+}
+
+button {
+    font-weight: bolder;
+    background-color: #005bc5;
+    border: 0px;
+    padding: 10px;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.text-gap-tabela {
+    margin-top: 30px;
+}
+
+input {
+    border-radius: 10px;
+    border: 1px solid #6d6c6c;
+    padding: 10px;
+    width: 310px;
+}
+
+.text-elements-center {
+    margin-top: 20px;
     text-align: center;
+}
+
+.text-left-preencher {
+    text-align: left;
+}
+
+main {
+    text-align: left;
+    margin-left: 20px;
 }

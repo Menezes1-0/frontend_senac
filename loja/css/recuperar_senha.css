@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+header {
+    color: #005bc5;
+    text-align: center;
+    padding: 20px;
+}
+
+
+input[type="password"],
+input[type="password"] {
+    padding: 10px;
+    width: 310px;
+    border-radius: 10px;
+    border: 1px solid #012599;
+}
+
+button {
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    width: 330px;
+    background-color: #1361c7;
+    border: 0px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+a {
+    color: #005bc5;
+}
+
+.text-recuperar-left {
+    display: flex;
+    justify-content: center;
+}
+
+label {
+    color: #005bc5;
+}
+
+.text-gap-elementos {
+    margin-top: 40px;
+}
+
+legend {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.text-voltar-login-right {
+    text-align: center;
+}
+
+input[type="password"]:hover{
+    border: 2px solid #012599;
+}

@@ -5,36 +5,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="wdith=device-wdith, intitial-scale=1.0">
     <title>Redefinir senha - Portal do aluno</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="../css/recuperar_senha.css">
 
 </head>
 
 <body>
     <header>
-        <img src="../img/cadeado.png" alt="cadeado" width="50">
         <h1>Redefinir senha</h1>
         <p>Crie uma nova senha para recuperar o acesso à sua conta.</p>
     </header>
+
     <main>
-        <fieldset>
-            <div>
+        <div>
+
+
+            <legend><img src="../img/cadeado.png" alt="cadeado" width="100"></legend>
+            <div class="text-recuperar-left">
                 <form>
+                    <div>
+                        <div class="text-gap-elementos">
+                            <label for="Nova senha">Nova senha</label><br>
+                            <input type="password" id="nova-senha" placeholder="Digite sua nova senha" required><br><br>
+                        </div>
+                        
+                        <div>
+                            <label for="Confirmar nova senha">Confirmar nova senha</label><br>
+                            <input type="password" id="nova-senha" placeholder="Confirme sua nova senha"><br>
+                        </div>
+
+                    </div>
+                    
                     <p>
-                        <label for="Nova senha">Nova senha</label><br>
-                        <input type="password" id="nova-senha" placeholder="Digite sua nova senha" required><br><br>
-
-                        <label for="Confirmar nova senha">Confirmar nova senha</label><br>
-                        <input type="password" id="nova-senha" placeholder="Confirme sua nova senha"><br>
-
+                        <button type="submit">Salvar</button>
                     </p>
-
-                    <p>
-                        <button type="submit">Salvar nova senha</button>
+                    
+                    <p class="text-voltar-login-right">
+    
+                        <a href="login.html">Voltar ao login</a>
                     </p>
-                    <a href="login.html">Voltar ao login</a>
                 </form>
             </div>
-        </fieldset>
+
+        </div>
     </main>
 </body>
 
